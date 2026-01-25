@@ -1,2 +1,4 @@
 # DATA-ANALYSIS-OF-NOBEL-PRIZES
-This project analyzes the Nobel Prize dataset using Python and pandas to uncover insights about laureates, award categories, gender trends, and repeat winners. It demonstrates how data science methods can transform raw data into meaningful interpretations of historical and social patterns.
+This project conducts an exploratory data analysis (EDA) of the Nobel Prize dataset using Python and Pandas to uncover patterns across years, categories, gender, and prize-sharing structures. The analysis includes data cleaning, handling missing values, identifying multiple-time laureates, and studying historical trends using rolling averages.
+
+This repository demonstrates practical skills in data preprocessing, aggregation, and time-series analysis for research and analytics applications.
